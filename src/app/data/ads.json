@@ -1,0 +1,147 @@
+[
+  {
+    "id": "20",
+    "title": "Deco Service",
+    "description": "\r\nImagine an atmosphere filled with beauty and wonder. We specialize in creating breathtaking decorative experiences, from lush floral arrangements and delicate drapery to enchanting lighting. Let us handle the aesthetics, so you can focus on making unforgettable memories.",
+    "img": "/uploads/ad-1762844487937.webp",
+    "category": "Decoration",
+    "price": 200,
+    "contact": "deco@gmail.com",
+    "supplierName": "Deco",
+    "email": "deco@gmail.com",
+    "startDate": "2025-11-10",
+    "endDate": "2025-12-10",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762844487945.5413.jpg",
+      "/uploads/ad-additional-1762844487951.5671.webp",
+      "/uploads/ad-additional-1762844487958.6174.jpg"
+    ]
+  },
+  {
+    "id": "21",
+    "title": "5Star Service",
+    "description": "The soft glow of lights, the elegant table settings, the subtle textures... our interior is a silent symphony that complements every dish. We've set the stage for your most memorable meals, where every conversation is enriched by the surroundings.\r\nReserve an evening of exquisite food and atmosphere. 5Star awaits.",
+    "img": "/uploads/ad-1762889404433.jpg",
+    "category": "Restaurant",
+    "price": 100,
+    "contact": "star@gamil.com",
+    "supplierName": "5Star",
+    "email": "star@gamil.com",
+    "startDate": "2025-11-11",
+    "endDate": "2025-12-11",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762889404454.0837.jpg",
+      "/uploads/ad-additional-1762889404473.0154.jpg",
+      "/uploads/ad-additional-1762889404627.3743.jpg",
+      "/uploads/ad-additional-1762889404633.4104.jpg"
+    ]
+  },
+  {
+    "id": "22",
+    "title": "Mc education Service",
+    "description": "At Mc Education, we don't just teach facts; we nurture thinkers, creators, and leaders. Our dynamic learning environment is designed to ignite passion and unlock the unique potential within every student. This is where future success begins.\r\nSchedule a tour and discover the [School Name] difference. Enroll for the upcoming semester!",
+    "img": "/uploads/ad-1762889798637.jpg",
+    "category": "Education",
+    "price": 300,
+    "contact": "mceducation@gmail.com",
+    "supplierName": "Mc education",
+    "email": "mceducation@gmail.com",
+    "startDate": "2025-11-11",
+    "endDate": "2025-12-11",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762889798643.96.jpg",
+      "/uploads/ad-additional-1762889798647.4565.png"
+    ]
+  },
+  {
+    "id": "23",
+    "title": "Same Day Service",
+    "description": "Slow performance, virus infections, hardware failures? Don't panic! We provide fast, reliable, and affordable repair services for all your tech needs. From simple tune-ups to complex hardware replacements, our experts get you back up and running quickly.\r\nStop by our shop or schedule a pickup. Fast, friendly, and fixed right!",
+    "img": "/uploads/ad-1762890096533.png",
+    "category": "Computer Service",
+    "price": 400,
+    "contact": "same@gmail.com",
+    "supplierName": "Same Day",
+    "email": "same@gmail.com",
+    "startDate": "2025-11-11",
+    "endDate": "2025-12-11",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762890096540.5088.webp",
+      "/uploads/ad-additional-1762890096545.8557.jpg",
+      "/uploads/ad-additional-1762890096550.6516.jpg",
+      "/uploads/ad-additional-1762890096557.4897.jpg"
+    ]
+  },
+  {
+    "id": "24",
+    "title": "Clean House Service",
+    "description": "Go beyond surface-level cleaning. We focus on the details others miss—sanitizing high-touch areas, deep-cleaning kitchens and bathrooms, and leaving your home not just clean, but refreshed and healthy.\r\n Experience the difference. Schedule your premium clean now.",
+    "img": "/uploads/ad-1762890401607.gif",
+    "category": "House Keeping",
+    "price": 200,
+    "contact": "clean@gmail.com",
+    "supplierName": "Clean House",
+    "email": "clean@gmail.com",
+    "startDate": "2025-11-11",
+    "endDate": "2025-12-11",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762890401614.6584.jpg",
+      "/uploads/ad-additional-1762890401619.5774.png",
+      "/uploads/ad-additional-1762890401624.2417.jpg",
+      "/uploads/ad-additional-1762890401630.8267.jpg",
+      "/uploads/ad-additional-1762890401636.2227.webp"
+    ]
+  },
+  {
+    "id": "25",
+    "title": "Kalyani Service",
+    "description": "Is your home outdated or not functioning for your family? We specialize in transforming existing spaces into the home of your dreams. From kitchen makeovers to full-house renovations, we manage the entire process with minimal disruption to your life.\r\nYour dream kitchen, bathroom, or home is waiting. Get a free estimate today!\r\n",
+    "img": "/uploads/ad-1762890771507.png",
+    "category": "Construction",
+    "price": 500,
+    "contact": "kalyani@gmail.com",
+    "supplierName": "Kalyani",
+    "email": "kalyani@gmail.com",
+    "startDate": "2025-11-11",
+    "endDate": "2025-12-11",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762890771516.6807.jpeg",
+      "/uploads/ad-additional-1762890771521.085.png",
+      "/uploads/ad-additional-1762890771530.283.jpg",
+      "/uploads/ad-additional-1762890771540.2004.jpg"
+    ]
+  },
+  {
+    "id": "26",
+    "title": "Korea BBQ Service",
+    "description": "Craving that K-Food vibe? Dive into a world of bold flavors. From fiery Kimchi Jjigae and savory Bulgogi bowls to our famous crispy Korean Fried Chicken, we’ve got the tastes that will make your taste buds dance.\r\n Your next flavor adventure is here. Check out our menu and order now!",
+    "img": "/uploads/ad-1762891079844.jpg",
+    "category": "Restaurant",
+    "price": 250,
+    "contact": "korea@gmail.com",
+    "supplierName": "Korea BBQ",
+    "email": "korea@gmail.com",
+    "startDate": "2025-11-12",
+    "endDate": "2025-12-13",
+    "views": 0,
+    "approved": true,
+    "additionalImages": [
+      "/uploads/ad-additional-1762891079850.9739.jpg",
+      "/uploads/ad-additional-1762891079858.1726.jpg",
+      "/uploads/ad-additional-1762891079863.2378.jpg",
+      "/uploads/ad-additional-1762891079867.6042.webp"
+    ]
+  }
+]
